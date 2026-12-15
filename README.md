@@ -7,7 +7,7 @@ Réalisé par Salma Majri · Encadré par Pr. Zakariae EN-NAIMANI · Module NLP,
 
 ## Application en ligne
 
-Démonstration : https://phish-or-legit-majrisalma.streamlit.app/
+Démonstration : https://phishlegit-majrisalma.streamlit.app/
 
 ## Données
 
