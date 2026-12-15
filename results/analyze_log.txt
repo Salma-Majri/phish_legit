@@ -1,0 +1,44 @@
+MLP+Attn {
+ "spearman_vs_LR_coef": [
+  0.22848343119624126,
+  3.30889467085549e-12
+ ],
+ "n_tokens": 907,
+ "deletion_drop_attention_top1": 0.009269325993955135,
+ "deletion_drop_random": 0.0007939760689623654,
+ "deletion_drop_LR_top1": 0.009846647270023823,
+ "n_phish_tested": 250
+}
+  top tokens: [('url', 6.83), ('summary', 6.37), ('graphics', 6.22), ('registration', 5.97), ('men', 5.72), ('run', 5.56), ('linguistic', 5.5), ('english', 5.38)]
+RNN+Attn {
+ "spearman_vs_LR_coef": [
+  0.03129901314084916,
+  0.3464253102888699
+ ],
+ "n_tokens": 907,
+ "deletion_drop_attention_top1": 0.015986427664756775,
+ "deletion_drop_random": 0.0027198148891329765,
+ "deletion_drop_LR_top1": 0.010173309594392776,
+ "n_phish_tested": 250
+}
+  top tokens: [('here', 2.33), ('wish', 2.22), ('info', 2.21), ('believe', 2.19), ('your', 2.18), ('currently', 2.13), ('signed', 2.12), ('department', 2.09)]
+BiGRU+Attn {
+ "spearman_vs_LR_coef": [
+  0.08881290082397966,
+  0.0074433290684614815
+ ],
+ "n_tokens": 907,
+ "deletion_drop_attention_top1": 0.01869996264576912,
+ "deletion_drop_random": 0.002288287039846182,
+ "deletion_drop_LR_top1": 0.017683953046798706,
+ "n_phish_tested": 250
+}
+  top tokens: [('job', 3.48), ('wish', 3.18), ('important', 3.05), ('company', 3.01), ('receive', 2.97), ('your', 2.93), ('http', 2.91), ('com', 2.83)]
+BiGRU+Attn (seed 0) - faux négatifs : 46 | faux positifs : 58
+FN p=0.14 | attention -> ['numtok', 'numtok', 'numtok'] | 'the product they dont want you to have . . . > > attention : are you buying from the " information america " type companies for . 10 - . 15 cents per record , we sell the same types of data for 1000 \' s of records per penny ! as a matter of fact several of these companies use and sell our data since did not have the skills to compile / append the n'
+FN p=0.24 | attention -> ['your', 'interest', 'at'] | "follow - up crm software good morning , i ' m following up on an email sent to you a few weeks back to see if your interest in a help desk outsourcing solution software or development might be a consideration for now or in 2005 . we specialize in workflow collaboration software and the only firm that is assessed at communication management incorpor"
+FN p=0.00 | attention -> ['numtok', 'numtok', 'thoreau'] | 'because she wanted it agave city change what time varou luck is the residue of design . - branch rickey - former owner of the brooklyn dodger baseball team but the gift is nothing without work . - emile zola ( 1840 - 1902 ) distrust any enterprise that requires new clothes . - henry david thoreau ( 1817 - 1862 )'
+FP p=0.89 | attention -> ['at', 'your', 'http'] | 'llt v . 2 , n . 1 we are happy to announce that vol . 2 , no . 1 of language learning & technology is now available at http : / / polyglot . cal . msu . edu / llt . this is a special issue on " the design and evaluation of multimedia software , " and the contents are listed below . please visit the llt web site and be sure to enter your free subscr'
+FP p=0.93 | attention -> ['who', 'who', 'current'] | 'do you know who . . bill , do you know who in houston keeps up the lotus notes database ? there is a 2 week gap in the database between current and archived records . just wondering if you know . . virginia'
+FP p=0.90 | attention -> ['recent', 'publications', 'or'] | "launch issue / the risk desk dear trading and risk exec : i ' ve attached the premier issue of our newest publication covering the traded energy markets - - the risk desk - - sister publication to our leading weekly , the desk . the attached issue ( a pdf file ) is of course free and has zero obligation . the publication was created in response fro"
+exemples : [('Phishing détecté', 'get the software you need , now ! save money on buying softw'), ('Phishing détecté', 'Lowest rates available for term life insurance! Take a momen'), ('Légitime détecté', 'On 27 Aug 2002 at 15:00, Rohit Khare wrote:\n> \n> DATAPOWER T'), ('Légitime détecté', 'slides for presentation sally draft presentation - including'), ('Erreur : phishing manqué (faux négatif)', 'because she wanted it agave city change what time varou luck'), ('Erreur : fausse alerte (faux positif)', 'new su bridge some people are having problems getting the ne')]

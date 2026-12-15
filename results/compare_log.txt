@@ -1,0 +1,12 @@
+train_fit=3600  val=900  test=1500  |V|=13154
+MLP         params=846081 ep=13.2 | th=0.5: P=0.961 R=0.970 F1=0.966+-0.003 PR-AUC=0.987 Brier=0.028 | th*: F1=0.962 (16s)
+MLP+Attn    params=848193 ep=10.8 | th=0.5: P=0.949 R=0.958 F1=0.953+-0.005 PR-AUC=0.983 Brier=0.038 | th*: F1=0.953 (17s)
+RNN         params=854401 ep= 9.0 | th=0.5: P=0.832 R=0.847 F1=0.838+-0.021 PR-AUC=0.893 Brier=0.127 | th*: F1=0.838 (81s)
+RNN+Attn    params=856513 ep= 9.0 | th=0.5: P=0.945 R=0.938 F1=0.941+-0.007 PR-AUC=0.982 Brier=0.046 | th*: F1=0.942 (106s)
+BiGRU       params=900097 ep= 8.0 | th=0.5: P=0.931 R=0.936 F1=0.933+-0.003 PR-AUC=0.979 Brier=0.053 | th*: F1=0.934 (431s)
+BiGRU+Attn  params=904257 ep= 7.6 | th=0.5: P=0.939 R=0.947 F1=0.943+-0.007 PR-AUC=0.983 Brier=0.045 | th*: F1=0.941 (457s)
+bootstrap dF1 MLP+Attn - MLP: -0.002  IC95% [-0.009, +0.006]
+bootstrap dF1 RNN+Attn - RNN: +0.056  IC95% [+0.042, +0.071]
+bootstrap dF1 BiGRU+Attn - BiGRU: +0.011  IC95% [+0.002, +0.021]
+bootstrap dF1 BiGRU+Attn - MLP+Attn: -0.006  IC95% [-0.015, +0.002]
+Saved results/dl_metrics.json
